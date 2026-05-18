@@ -1,0 +1,14 @@
+type Product {
+  id: ID
+  name: String
+  category: String
+  price: Float
+  rating: Float
+}
+
+type Query {
+  products: [Product]
+  filter(minPrice: Float): [Product]
+  sort: [Product]
+  discount(percent: Float): [Product]
+}
